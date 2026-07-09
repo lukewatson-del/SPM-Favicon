@@ -1,0 +1,2 @@
+# SPM-Favicon
+SPM Favicon
